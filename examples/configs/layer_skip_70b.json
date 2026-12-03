@@ -1,0 +1,14 @@
+{
+  "name": "layer-skip-70b-dense",
+  "unique_layers": 80,
+  "loop_core_layers": 0,
+  "loop_passes": 1,
+  "hidden_size": 8192,
+  "vocab_size": 128256,
+  "weight_bpw": 4.0,
+  "is_moe": false,
+  "dense_layer_params_m": 875.0,
+  "draft_layers": 20,
+  "expected_tau": 4.0,
+  "draft_k": 7
+}

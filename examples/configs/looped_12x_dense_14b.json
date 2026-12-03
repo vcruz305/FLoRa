@@ -1,0 +1,13 @@
+{
+  "name": "looped-12x-dense-14b",
+  "unique_layers": 6,
+  "loop_core_layers": 4,
+  "loop_passes": 12,
+  "hidden_size": 4096,
+  "vocab_size": 128256,
+  "weight_bpw": 8.0,
+  "is_moe": false,
+  "dense_layer_params_m": 320.0,
+  "expected_tau": 5.0,
+  "draft_k": 7
+}

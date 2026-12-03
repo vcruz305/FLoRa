@@ -1,0 +1,17 @@
+{
+  "name": "looped-3x-moe-30b",
+  "unique_layers": 24,
+  "loop_core_layers": 8,
+  "loop_passes": 3,
+  "hidden_size": 2048,
+  "vocab_size": 200064,
+  "weight_bpw": 4.0,
+  "is_moe": true,
+  "num_experts": 128,
+  "verify_top_k": 8,
+  "draft_top_k": 4,
+  "expert_params_m": 9.0,
+  "dense_layer_params_m": 40.0,
+  "expected_tau": 4.4,
+  "draft_k": 7
+}

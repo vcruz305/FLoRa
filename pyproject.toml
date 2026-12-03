@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flora-spec"
+version = "0.1.0"
+description = "FLoRa (Floodgates LoRA): self-speculative decoding feasibility planner, trainer, evaluator, and exporter for looped and depth-skip transformers"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [{ name = "Victor Cruz" }]
+keywords = [
+    "speculative-decoding",
+    "floodgates",
+    "looped-transformers",
+    "lora",
+    "markov-head",
+    "llm-inference",
+]
+dependencies = [
+    "torch>=2.2",
+    "safetensors>=0.4",
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+hf = ["transformers>=4.45", "tokenizers>=0.20"]
+
+[project.scripts]
+flora = "flora.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
