@@ -103,7 +103,8 @@ Floodgates beats DSpark everywhere (`+36–46%` offline $\tau$, `+7.7%` GB10 C=1
 - `tests/`: pytest suite (optional dev dependency).
 - `docs/LESSONS.md`: empirical field guide. What we measured and what not to repeat.
 - `docs/INKLING2_BENCHMARKS.md`: full `Inkling-2-Mini` benchmark tables (B200, RTX PRO 6000, GB10) and negative results.
-- `docs/ADAPTER_GUIDE.md`: adding a looped or depth-skip architecture.
+- `docs/ENGINE_INTEGRATION.md`: step-by-step guide to implementing Floodgates drafting and lossless verification in any inference engine.
+- `docs/ADAPTER_GUIDE.md`: adding a looped or depth-skip architecture to FLoRa's trainer.
 - `AGENTS.md`: contributor and coding-agent operating contract and verification commands.
 - `examples/`: toy quickstart and three planner configs.
 
@@ -125,3 +126,7 @@ Floodgates beats DSpark everywhere (`+36–46%` offline $\tau$, `+7.7%` GB10 C=1
   year    = {2026}
 }
 ```
+
+## License
+
+MIT License — see [LICENSE](LICENSE).
